@@ -17,7 +17,7 @@
     <article class="flex-1 min-w-0">
         @if (_notFound)
         {
-            <div class="prose dark:prose-invert max-w-none">
+            <div class="prose dark:prose-invert max-w-none wrap-break-word">
                 <p>No API reference page was found for <code>@Slug</code>.</p>
                 <p><a href="@ApiReferenceService.BaseUrl(Area)">Back to the @_areaLabel API reference index</a>.</p>
             </div>
@@ -28,7 +28,7 @@
         }
         else
         {
-            <div class="prose dark:prose-invert max-w-none">
+            <div class="prose dark:prose-invert max-w-none wrap-break-word">
                 <p class="lead text-lg text-base-600 dark:text-base-400">
                     Auto-generated reference for every public, documented type in @_areaLabel.
                 </p>
